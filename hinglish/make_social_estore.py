@@ -90,6 +90,20 @@ D = {
   dict(k='big', t='An order in just 2 taps.', s=''),
   dict(k='big', t='Same traffic. Same spend. More orders.', s=''),
   dict(k='cta', t='Want a faster store?', share='Save this and send it to a seller whose ads get clicks but no sales.')]),
+'m01': dict(label='E-COMMERCE · STORE CHECK', kw='STORE', slides=[
+  dict(k='hook', t='[[Rs 20,000]] in ads. 1,000 visitors. Only [[2]] orders.', s='The ads were fine. Swipe for why.'),
+  dict(k='ex', t='An online store spends Rs 20,000 on ads and gets 1,000 visitors.', s='Only 2 of them place an order.'),
+  dict(k='list', t='Why visitors left', items=['The page took 7 seconds to load', 'The order button was hard to find', 'There were no reviews']),
+  dict(k='flow', t='We fixed three things', steps=['Faster page', 'Order button on top', 'Reviews first'], s='Same ads. Same budget.'),
+  dict(k='big', t='Visitors stopped just browsing.', s='They started buying.'),
+  dict(k='cta', t='Want your store checked?', share='Save this and send it to a seller whose ads get clicks but no orders.')]),
+'m02': dict(label='MARKETING · AD AUDIENCE', kw='ADS', slides=[
+  dict(k='hook', t='[[Rs 10,000]] of a Rs 30,000 ad budget went to the wrong people.', s='Swipe for the one setting that fixed it.'),
+  dict(k='ex', t='A lawn suit store ran its ads across the whole country.', s='Men, kids and shops in other cities all saw them. Nobody bought.'),
+  dict(k='list', t='The one setting we changed', items=['Gender: women', 'Age: 25 to 45', 'Cities: 4']),
+  dict(k='big', t='Same budget.', s='The money now goes where the customer is.'),
+  dict(k='tip', c='ONE JOB IN THE AD', t='Size chahiye? Just comment.', s='Nothing else to do.'),
+  dict(k='cta', t='Want your ad audience checked?', share='Save this and send it to a seller who runs ads.')]),
 }
 
 def top(label, page=''):
